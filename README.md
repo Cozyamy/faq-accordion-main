@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-* **Solution URL**: [Add your solution link here](https://www.frontendmentor.io/solutions/your-solution)
-* **Live Site URL**: [Add your live site here](https://your-live-site-url.com)
+* **Solution URL**: [Frontend Mentor](https://www.frontendmentor.io/solutions/faq-accordion-accessible-responsive-accordion-with-vanilla-js-K2jCCt8E_W)
+* **Live Site URL**: [Live Site](https://cozyamy.github.io/faq-accordion-main/)
 
 ---
 
